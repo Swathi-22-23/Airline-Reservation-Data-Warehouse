@@ -1,0 +1,27 @@
+flight_id,airline,source,destination,aircraft
+1,SkyWings,New York,Los Angeles,Boeing 737
+2,SkyWings,Los Angeles,New York,Boeing 737
+3,SkyWings,New York,Chicago,Airbus A320
+4,SkyWings,Chicago,New York,Airbus A320
+5,SkyWings,Los Angeles,Chicago,Boeing 757
+6,SkyWings,Chicago,Los Angeles,Boeing 757
+7,SkyWings,New York,Miami,Boeing 737
+8,SkyWings,Miami,New York,Boeing 737
+9,SkyWings,Los Angeles,Miami,Airbus A321
+10,SkyWings,Miami,Los Angeles,Airbus A321
+11,SkyWings,New York,San Francisco,Boeing 777
+12,SkyWings,San Francisco,New York,Boeing 777
+13,SkyWings,Chicago,Miami,Boeing 737
+14,SkyWings,Miami,Chicago,Boeing 737
+15,SkyWings,Los Angeles,San Francisco,Airbus A320
+16,SkyWings,San Francisco,Los Angeles,Airbus A320
+17,SkyWings,New York,Seattle,Boeing 757
+18,SkyWings,Seattle,New York,Boeing 757
+19,SkyWings,Chicago,San Francisco,Boeing 777
+20,SkyWings,San Francisco,Chicago,Boeing 777
+21,SkyWings,Miami,San Francisco,Boeing 777
+22,SkyWings,San Francisco,Miami,Boeing 777
+23,SkyWings,Seattle,Los Angeles,Airbus A320
+24,SkyWings,Los Angeles,Seattle,Airbus A320
+25,SkyWings,Seattle,Chicago,Boeing 737
+26,SkyWings,Chicago,Seattle,Boeing 737
